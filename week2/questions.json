@@ -1,0 +1,17 @@
+[
+ ["1a","Why does marks[5] raise an IndexError for five students?"],
+ ["1a","How can I read the last score using a negative index?"],
+ ["1b","How do I save a copy before editing scores?"],
+ ["1b","Which method adds another student to the end?"],
+ ["1c","How is the class average calculated?"],
+ ["1c","Which scores exceed the mean of 78?"],
+ ["1d","Why should names stay paired with grades when sorting?"],
+ ["1d","What is the difference between sorted and sort?"],
+ ["2a","Which slice returns Pyt from Python?"],
+ ["2a","How does Python distinguish text from variable names?"],
+ ["2b","How can I remove extra spaces around a name?"],
+ ["2b","How can multiple gaps between words become one space?"],
+ ["2c","How do I compare labels regardless of uppercase or lowercase?"],
+ ["2c","Why should a search reject a blank query?"],
+ ["2d","Why does assigning a new letter to course[0] cause a TypeError?"]
+]
